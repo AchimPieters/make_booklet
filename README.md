@@ -101,6 +101,3 @@ Contributions and pull requests are welcome. Potential improvements:
 
 If you encounter problems or have suggestions, please open an issue in the repository.
 
----------------------------------------------------------------------
-
-End of README.
